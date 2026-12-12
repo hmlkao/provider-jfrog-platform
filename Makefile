@@ -63,7 +63,7 @@ KIND_VERSION = v0.31.0
 UPTEST_VERSION = v2.2.0
 CRDDIFF_VERSION = v0.12.1
 # https://github.com/crossplane/cli/releases
-CROSSPLANE_CLI_VERSION = v2.5.0
+CROSSPLANE_CLI_VERSION = v2.5.1
 # for e2e testing
 # https://github.com/crossplane/crossplane/releases
 CROSSPLANE_VERSION = 2.5.0
